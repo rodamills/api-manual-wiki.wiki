@@ -17,11 +17,9 @@ To place a bet, please check the sections How to place a straight bet and How to
 To check the status of the placed bet, you need to call Get Bets operation. The recommended way is to use betId.
 For bets on live events that are in PENDING_ACCEPTANCE state, you can call Get Bets every 5 sec to get the new status of the bet, if accepted or rejected.
 
-
 ***
 ### How to Place a Straight Bet
 ***
-
 
 **Step 1 - Call Get Fixtures operation**
 
