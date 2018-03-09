@@ -22,7 +22,6 @@ For bets on live events that are in `PENDING_ACCEPTANCE` state, you can call `Ge
 ***
 ## How to Place a Straight Bet
 ***
-
 **Step 1 - Call Get Fixtures operation**
 
 This will return the list of events that are currently offered. To get updates, use delta requests (with `since` parameter)
@@ -54,9 +53,6 @@ A period in an event is open for betting if:
 3. Get Odds Response -> `Period Type` -> cutoff is in the future.
 
 Please note that for live events, odds change quite frequently as well as the event status, from O/I to H and vice versa. Due to these frequent changes, it’s possible that you will be getting status `NOT_EXISTS` in the `Get Line` response more often than for the dead ball events.
-
-
-
 ***
 ## How to Place a Parlay Bet
 ***
@@ -79,9 +75,6 @@ For each event and bet type you want to bet on, construct a `Leg` object for `Ge
 **Step 4 – Call Place Parlay Bet**
 
 Construct a list of legs using `lineId` values from `Get Parlay Lines` response and specify `roundRobbinOptions` out of those returned in the `Get Parlay Lines` response.
-
-
-
 ***
 ## How to Place a Teaser Bet
 ***
