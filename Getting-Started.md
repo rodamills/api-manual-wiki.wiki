@@ -111,3 +111,71 @@ Prior to submitting a special bet, you can call this endpoint to validate your p
 **Step 4 – Call Place Special Bet operation**
 
 Using the information obtained from the previous steps, build and place your bet.
+***
+Betting on Events with Live Delay
+***
+Bets placed on events with live delay are treated differently than other bets. They get `betId` assigned only once they are `ACCEPTED`.
+
+The only way to find out the status of such a bet is by querying `Get Bets V2` by `uniqueRequestIds`:
+
+> /v2/bets?uniqueRequestIds=86a90ab9-fca1-4703-a11c-ce329a85584e
+
+
+As long as the bet is in `PENDING_ACCEPTANCE`, the response would be:
+
+> `{`
+>     `"straightBets": [`
+>         `{`
+>             `"uniqueRequestId": "86a90ab9-fca1-4703-a11c-ce329a85584e",`
+>             `"betStatus": " PENDING_ACCEPTANCE"`
+>         `}`
+>     `]`
+> `}`
+
+
+NOTE: Status can change from PENDING_ACCEPTANCE to NOT_ACCEPTED or ACCEPTED
+
+
+If the bet was NOT_ACCEPTED, the response would be:
+{
+    "straightBets": [
+        {
+            "uniqueRequestId": "86a90ab9-fca1-4703-a11c-ce329a85584e",
+            "betStatus": "NOT_ACCEPTED"
+        }
+    ]
+}
+
+
+If the bet was ACCEPTED, the response includes the full bet details:
+{
+    "straightBets": [
+        {
+            "betId": 800110193,
+            "uniqueRequestId": "86a90ab9-fca1-4703-a11c-ce329a85584e",
+            "wagerNumber": 1,
+            "placedAt": "2017-12-20T21:57:22Z",
+            "betStatus": "ACCEPTED",
+            "betType": "MONEYLINE",
+            "win": 2519.25,
+            "risk": 11991.63,
+            "oddsFormat": "AMERICAN",
+            "updateSequence": 175277412,
+            "sportId": 29,
+            "leagueId": 5595,
+            "eventId": 799939900,
+            "price": -476,
+            "teamName": "Universitario",
+            "team1": "Universitario",
+            "team2": "Club Petrolero",
+            "periodNumber": 0,
+            "isLive": "TRUE"
+        }
+    ]
+}
+
+We apply live delay of around 6 seconds, so the first call to Get Bets V2 should be 6 seconds after placing a bet.
+
+30 minutes after placing a bet, we will stop returning a response for provided uniqueRequestId. This is due to cache cleanup to maintain optimal performance.
+
+Please also note that the RUNNING bet list does not return any live delay bets that are PENDING_ACCEPTANCE or NOT_ACCEPTED.
