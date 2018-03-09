@@ -98,11 +98,11 @@ Using the information obtained from the previous steps, build and place your bet
 ***
 **Step 1 – Call Get Special Fixtures operation**
 
-This will return the list of specials that are currently offered. To get updates use delta requests (with since parameter)
+This will return the list of specials that are currently offered. To get updates use delta requests (with `since `parameter)
 
 **Step 2 – Call Get Special Odds operation**
 
-This will return the list of special odds that are currently offered. To get updates use delta requests (with since parameter)
+This will return the list of special odds that are currently offered. To get updates use delta requests (with `since` parameter)
  
 **Step 3 – Optionally; call Get Special Lines operation**
 
