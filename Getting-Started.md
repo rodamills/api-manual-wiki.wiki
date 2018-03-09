@@ -21,6 +21,7 @@ To check the status of the placed bet, you need to call `Get Bets` operation and
 For bets on live events that are in `PENDING_ACCEPTANCE` state, you can call `Get Bets` every 5 sec to get the new status of the bet, if accepted or rejected.
 
 
+
 ***
 ## How to Place a Straight Bet
 ***
@@ -58,6 +59,7 @@ A period in an event is open for betting if:
 Please note that for live events, odds change quite frequently as well as the event status, from O/I to H and vice versa. Due to these frequent changes, it’s possible that you will be getting status `NOT_EXISTS` in the `Get Line` response more often than for the dead ball events.
 
 
+
 ***
 ## How to Place a Parlay Bet
 ***
@@ -80,6 +82,7 @@ For each event and bet type you want to bet on, construct a `Leg` object for `Ge
 **Step 4 – Call Place Parlay Bet**
 
 Construct a list of legs using `lineId` values from `Get Parlay Lines` response and specify `roundRobbinOptions` out of those returned in the `Get Parlay Lines` response.
+
 
 
 ***
