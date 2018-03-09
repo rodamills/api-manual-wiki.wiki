@@ -112,7 +112,7 @@ Prior to submitting a special bet, you can call this endpoint to validate your p
 
 Using the information obtained from the previous steps, build and place your bet.
 ***
-Betting on Events with Live Delay
+## Betting on Events with Live Delay
 ***
 Bets placed on events with live delay are treated differently than other bets. They get `betId` assigned only once they are `ACCEPTED`.
 
@@ -124,12 +124,19 @@ The only way to find out the status of such a bet is by querying `Get Bets V2` b
 As long as the bet is in `PENDING_ACCEPTANCE`, the response would be:
 
 > `{`
+
 >     `"straightBets": [`
+
 >         `{`
+
 >             `"uniqueRequestId": "86a90ab9-fca1-4703-a11c-ce329a85584e",`
+
 >             `"betStatus": " PENDING_ACCEPTANCE"`
+
 >         `}`
+
 >     `]`
+
 > `}`
 
 
