@@ -123,7 +123,7 @@ The only way to find out the status of such a bet is by querying `Get Bets V2` b
 
 As long as the bet is in `PENDING_ACCEPTANCE`, the response would be:
 
-`{`
+`  {`
 
     `"straightBets": [`
 
@@ -137,7 +137,7 @@ As long as the bet is in `PENDING_ACCEPTANCE`, the response would be:
 
     `]`
 
-`}`
+`  }`
 
 
 NOTE: Status can change from PENDING_ACCEPTANCE to NOT_ACCEPTED or ACCEPTED
