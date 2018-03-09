@@ -60,18 +60,22 @@ Please note that for live events, odds change quite frequently as well as the ev
 ## How to Place a Parlay Bet
 ***
 **Step 1 – Call Get Fixtures operation**
+
 This will return the list of events that are currently offered. To get updates use delta requests (with since parameter)
 
 **Step 2 – Call Get Odds operation**
+
 This will return the list of odds that are currently offered. To get updates use delta requests (with since parameter)
 
 **Step 3 – Call Get Parlay Lines operation**
+
 For each event and bet type you want to bet on, construct a Leg object for Get Parlay Lines call and submit your request using:  `POST /line/parlay`
 
 -> If response contains _Invalid Legs_ – remove them and resubmit the request
 -> If response has `status = ‘VALID’` – place parlay bet request can be created
 
 **Step 4 – Call Place Parlay Bet**
+
 Construct a list of legs using `lineId` values from `Get Parlay Lines` response and specify `roundRobbinOptions` out of those returned in the `Get Parlay Lines` response.
 
 
