@@ -71,7 +71,7 @@ This will return the list of odds that are currently offered. To get updates use
 
 For each event and bet type you want to bet on, construct a `Leg` object for `Get Parlay Lines` call and submit your request using:  `POST /line/parlay`
 
--> If response contains _Invalid Legs_ – remove them and resubmit the request
+-> If response contains `Invalid Legs` – remove them and resubmit the request
 
 -> If response has `status = ‘VALID’` – place parlay bet request can be created
 
