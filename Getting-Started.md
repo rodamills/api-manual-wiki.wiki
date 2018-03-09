@@ -42,10 +42,6 @@ Please note that the limits in the `Get Odds` response are general limits.
 
 To place a bet, you need to call `Place Bet` operation.
 
-To place a bet, you need to call _Place Bet_ operation.
-
-To place a bet, you need to call **Place Bet** operation.
-
 Table shows how to do mapping of Get Odds operation response to `Place Bet `and `Get Line` request.
 
 -image-
@@ -59,5 +55,24 @@ A period in an event is open for betting if:
 3. Get Odds Response -> `Period Type` -> cutoff is in the future.
 
 Please note that for live events, odds change quite frequently as well as the event status, from O/I to H and vice versa. Due to these frequent changes, it’s possible that you will be getting status `NOT_EXISTS` in the `Get Line` response more often than for the dead ball events.
+
+***
+## How to Place a Parlay Bet
+***
+**Step 1 – Call Get Fixtures operation**
+This will return the list of events that are currently offered. To get updates use delta requests (with since parameter)
+
+**Step 2 – Call Get Odds operation**
+This will return the list of odds that are currently offered. To get updates use delta requests (with since parameter)
+
+**Step 3 – Call Get Parlay Lines operation**
+For each event and bet type you want to bet on, construct a Leg object for Get Parlay Lines call and submit your request using:  `POST /line/parlay`
+
+-> If response contains _Invalid Legs_ – remove them and resubmit the request
+-> If response has `status = ‘VALID’` – place parlay bet request can be created
+
+**Step 4 – Call Place Parlay Bet**
+Construct a list of legs using `lineId` values from `Get Parlay Lines` response and specify `roundRobbinOptions` out of those returned in the `Get Parlay Lines` response.
+
 
 
