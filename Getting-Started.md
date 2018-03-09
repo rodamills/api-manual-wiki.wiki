@@ -1,4 +1,4 @@
-### Step 1 - Sign Up
+**Step 1 - Sign Up**
 
 To get started, you would need to create an account.
 
