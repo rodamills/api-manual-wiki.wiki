@@ -37,3 +37,17 @@ Call Get Line operation if you need exact limits or if you are interested in a s
 
 To place a bet, you need to call Place Bet operation.
 
+Table shows how to do mapping of Get Odds operation response to Place Bet and Get Line request.
+<image>
+
+If you call _Get Line_ operation, use the `lineId` (`altLineId`) from the response.
+
+A period in an event is open for betting if:
+
+1. Get Fixtures Response -> Event Type -> status has a value 1 or 0
+2. Event period has odds in Get Odds Response
+3. Get Odds Response -> Period Type -> cutoff is in the future.
+
+Please note that for live events, odds change quite frequently as well as the event status, from O/I to H and vice versa. Due to these frequent changes, it’s possible that you will be getting status NOT_EXISTS in the Get Line response more often than for the dead ball events.
+
+
