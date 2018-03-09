@@ -6,16 +6,21 @@ Please note that in order to access Pinnacle API, the account must be funded.
 
 **Step 2 - Get a List of Offered Sports and Leagues**
 
-You would need to get the list of sports from Get Sports operation. If you are interested in particular leagues, you can get all sport leagues by calling Get Leagues operation.
+You would need to get the list of sports from `Get Sports` operation. 
+
+If you are interested in particular leagues, you can get all sport leagues by calling `Get Leagues` operation.
 
 **Step 3 - Place Bet**
 
-To place a bet, please check the sections How to place a straight bet and How to place a parlay bet
+To place a bet, please check the sections _How to place a straight bet_ and _How to place a parlay bet_
 
 **Step 4 - Get Bets**
 
-To check the status of the placed bet, you need to call Get Bets operation. The recommended way is to use betId.
-For bets on live events that are in PENDING_ACCEPTANCE state, you can call Get Bets every 5 sec to get the new status of the bet, if accepted or rejected.
+To check the status of the placed bet, you need to call `Get Bets` operation. 
+
+The recommended way is to use `betId`.
+
+For bets on live events that are in `PENDING_ACCEPTANCE` state, you can call `Get Bets` every 5 sec to get the new status of the bet, if accepted or rejected.
 
 ***
 ## How to Place a Straight Bet
@@ -38,7 +43,7 @@ Call Get Line operation if you need exact limits or if you are interested in a s
 To place a bet, you need to call Place Bet operation.
 
 Table shows how to do mapping of Get Odds operation response to Place Bet and Get Line request.
-<image>
+-image-
 
 If you call _Get Line_ operation, use the `lineId` (`altLineId`) from the response.
 
