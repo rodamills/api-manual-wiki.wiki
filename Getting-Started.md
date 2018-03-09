@@ -61,15 +61,15 @@ Please note that for live events, odds change quite frequently as well as the ev
 ***
 **Step 1 – Call Get Fixtures operation**
 
-This will return the list of events that are currently offered. To get updates use delta requests (with since parameter)
+This will return the list of events that are currently offered. To get updates use delta requests (with `since` parameter)
 
 **Step 2 – Call Get Odds operation**
 
-This will return the list of odds that are currently offered. To get updates use delta requests (with since parameter)
+This will return the list of odds that are currently offered. To get updates use delta requests (with `since` parameter)
 
 **Step 3 – Call Get Parlay Lines operation**
 
-For each event and bet type you want to bet on, construct a Leg object for Get Parlay Lines call and submit your request using:  `POST /line/parlay`
+For each event and bet type you want to bet on, construct a `Leg` object for `Get Parlay Lines` call and submit your request using:  `POST /line/parlay`
 
 -> If response contains _Invalid Legs_ – remove them and resubmit the request
 
