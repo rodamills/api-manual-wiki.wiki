@@ -42,6 +42,10 @@ Please note that the limits in the `Get Odds` response are general limits.
 
 To place a bet, you need to call `Place Bet` operation.
 
+To place a bet, you need to call _Place Bet_ operation.
+
+To place a bet, you need to call **Place Bet** operation.
+
 Table shows how to do mapping of Get Odds operation response to `Place Bet `and `Get Line` request.
 
 -image-
