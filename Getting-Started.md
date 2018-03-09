@@ -20,6 +20,7 @@ To check the status of the placed bet, you need to call `Get Bets` operation and
 
 For bets on live events that are in `PENDING_ACCEPTANCE` state, you can call `Get Bets` every 5 sec to get the new status of the bet, if accepted or rejected.
 
+
 ***
 ## How to Place a Straight Bet
 ***
@@ -56,6 +57,7 @@ A period in an event is open for betting if:
 
 Please note that for live events, odds change quite frequently as well as the event status, from O/I to H and vice versa. Due to these frequent changes, it’s possible that you will be getting status `NOT_EXISTS` in the `Get Line` response more often than for the dead ball events.
 
+
 ***
 ## How to Place a Parlay Bet
 ***
@@ -80,4 +82,22 @@ For each event and bet type you want to bet on, construct a `Leg` object for `Ge
 Construct a list of legs using `lineId` values from `Get Parlay Lines` response and specify `roundRobbinOptions` out of those returned in the `Get Parlay Lines` response.
 
 
+***
+## How to Place a Teaser Bet
+***
+**Step 1 – Call Get Teaser Groups operation**
+
+This will return the list of teasers by group containing all the details for each teaser. For example; the minimum/maximum number of legs, payout combinations for the chosen teaser and leagues for each teaser.
+
+**Step 2 – Call Get Teaser Odds operation**
+
+This will return the list of adjusted points that are currently offered for the given teaser.
+ 
+**Step 3 – Optionally, call Get Teaser Lines operation**
+
+Prior to submitting a teaser bet you can call this endpoint to validate your proposed bet, calculate the effective minimum/maximum win/risk bet limits, as well as get the price you will receive for the bet without actually placing a bet.
+
+**Step 4 – Call Place Teaser Bet operation**
+
+Using the information obtained from the previous steps, build and place your bet.
 
