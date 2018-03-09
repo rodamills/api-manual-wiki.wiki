@@ -22,6 +22,8 @@ For bets on live events that are in PENDING_ACCEPTANCE state, you can call Get B
 
 
 ## How to Place a Straight Bet
+***
+
 
 **Step 1 - Call Get Fixtures operation**
 
