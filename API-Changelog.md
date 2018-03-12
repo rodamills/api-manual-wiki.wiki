@@ -12,11 +12,11 @@ FIX: /v1/line/special returns {"status": "OFFLINE"} when a contestant line is no
 Sr. No. 4:  
 FIX: v1/fixtures/settled for Tennis sometimes returns negative value for team1ScoreSets and team2ScoreSets fields
 
-## December 21, 2017 - Lines API
+### December 21, 2017 - Lines API
 
 Sr. No. 1: FIX: /v1/fixtures/special - eventId filtering not working
 
-**October 11, 2017 - Bets API**
+###October 11, 2017 - Bets API
 
 Sr. No. 1: FEATURE: New operation /v2/bets/straight
 
