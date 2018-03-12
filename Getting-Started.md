@@ -63,11 +63,9 @@ PARAMETER - - - - - -GET ODDS RESPONSE PARAMETER
 
 Example 1:
 
->   Given: homeTeamType="Team1" 
-
->   When:  Selected odds is Spread Type -> away 
-
->   Then:  team=Team2 
+>   Given: homeTeamType="Team1"  
+>   When:  Selected odds is Spread Type -> away  
+>   Then:  team=Team2  
 
 Example 2:
 >When:  Selected odds is Moneyline Type -> draw
