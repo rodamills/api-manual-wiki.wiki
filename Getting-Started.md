@@ -66,6 +66,7 @@ PARAMETER - - - - - -GET ODDS RESPONSE PARAMETER
 >   When:  Selected odds is Spread Type -> away
 >   Then:  team=Team2
 
+
 >Example 2:
 >When:  Selected odds is Moneyline Type -> draw
 >Then:  team=Draw
