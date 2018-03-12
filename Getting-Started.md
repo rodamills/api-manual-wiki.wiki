@@ -132,18 +132,19 @@ As long as the bet is in `PENDING_ACCEPTANCE`, the response would be:
        ]
      }
 
-NOTE: Status can change from PENDING_ACCEPTANCE to NOT_ACCEPTED or ACCEPTED
+NOTE: Status can change from `PENDING_ACCEPTANCE` to `NOT_ACCEPTED` or `ACCEPTED`
 
 
 If the bet was NOT_ACCEPTED, the response would be:
-{
-    "straightBets": [
-        {
+
+     {
+        "straightBets": [
+           {
             "uniqueRequestId": "86a90ab9-fca1-4703-a11c-ce329a85584e",
             "betStatus": "NOT_ACCEPTED"
-        }
-    ]
-}
+           }
+       ]
+     }
 
 
 If the bet was ACCEPTED, the response includes the full bet details:
