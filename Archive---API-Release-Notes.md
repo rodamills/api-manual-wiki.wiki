@@ -58,6 +58,7 @@ FEATURE: isMaxStakeBet, new property in the Place Bet request
 Sr. No. 3:  
 FEATURE: updateSequence, new property in the Get Bets response for all bet types.
 
+***
 ### Version 7.9
 
 Sr. No. 1:  
@@ -69,6 +70,7 @@ FIX: Parlay odds returning incorrect values
 Sr. No. 3:  
 FEATURE: New Contest Limits calculation
 
+***
 ### Version 7.8
 
 Sr. No. 1:  
@@ -77,6 +79,7 @@ FEATURE: NEW OPERATION ['/v1/cancellationReasons'] - Get cancellation reasons AP
 Sr. No. 2:  
 FEATURE: 'cancellationReason' field added to response for 'v1/bets', 'v1/fixures/settled' and 'v1/fixtures/special/settled' operations
 
+***
 ### Version 7.7
 
 Sr. No. 1:  
