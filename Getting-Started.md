@@ -82,8 +82,8 @@ Example 3:
 
 7. lineId - - - - - - - - - Period Type -> lineId  
 
-8. altLineId - - - - - - - -Spread Type ->altLineId  
-           - - - - - - - - - - - - Total Points Type -> altLineId  
+8. altLineId - - - - - - - - Spread Type ->altLineId  
+           - - - - - - - - - Total Points Type -> altLineId  
 ***
 
 If you call `Get Line` operation, use the `lineId` (`altLineId`) from the response.
