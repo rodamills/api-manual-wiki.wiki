@@ -54,13 +54,9 @@ Table shows how to do mapping of Get Odds operation response to `Place Bet `and 
 
 > PeriodNumber - - - - Period Type -> number
 
-> team - - - - - - - - - - - Depends on selected odds from:
+> team - - - - - - - - - - - Depends on selected odds from Spread Type, Moneyline Type, Team Total Points
 
-· Spread Type
-· Moneyline Type
-· Team Total Points
-
-check the value in the corresponding Get Leagues Response -> League Type -> homeTeamType and set the appropriate value.
+>  - - - - - - - - - - - - - check the value in the corresponding Get Leagues Response -> League Type -> homeTeamType and set the appropriate value.
 
 Example 1:
 
