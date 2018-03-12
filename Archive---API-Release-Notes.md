@@ -89,3 +89,11 @@ v2/leagues---Request Invalid
 Previous Response: [Error Msg] (200)  
 New Response: BAD_REQUEST (400)
 
+v1/currencies or  
+v1/leagues or  
+v1/sports or  
+v2/leagues or  
+v2/sports---Server encountered error during processing  
+Previous Response: Internal server error (200)  
+New Response: INTERNAL_SERVER_ERROR (500)
+
