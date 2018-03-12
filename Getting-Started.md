@@ -55,7 +55,7 @@ A period in an event is open for betting if:
 Please note that for live events, odds change quite frequently as well as the event status, from O/I to H and vice versa. Due to these frequent changes, it’s possible that you will be getting status `NOT_EXISTS` in the `Get Line` response more often than for the dead ball events.
 ***
 ## How to Place a Parlay Bet
-***
+
 **Step 1 – Call Get Fixtures operation**
 
 This will return the list of events that are currently offered. To get updates use delta requests (with `since` parameter)
@@ -113,7 +113,7 @@ Prior to submitting a special bet, you can call this endpoint to validate your p
 Using the information obtained from the previous steps, build and place your bet.
 ***
 ## Betting on Events with Live Delay
-***
+
 Bets placed on events with live delay are treated differently than other bets. They get `betId` assigned only once they are `ACCEPTED`.
 
 The only way to find out the status of such a bet is by querying `Get Bets V2` by `uniqueRequestIds`:
