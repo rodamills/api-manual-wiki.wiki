@@ -185,4 +185,15 @@ API Version 7.5---Yes*--Get Odds Delta for an event with at least one period in 
 Sr. No. 2:  
 IMPROVEMENT: HTTP status/Response codes adjusted
 
+Sr. No. 3:  
+FEATURE: Added eventCount to Get Leagues and Get Sports response
 
+Sr. No. 4:  
+FEATURE: Added new operation Get Periods, to return all sport periods  
+GET /v1/periods?sportid={sportid}
+
+Sr. No. 5:  
+IMPROVEMENT: PlaceBet (straight) operation returns accepted price (only for ACCEPTED bets)
+
+Sr. No. 6:  
+FEATURE: Added more currencies to the Get Currencies response
