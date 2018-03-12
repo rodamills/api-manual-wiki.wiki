@@ -137,43 +137,43 @@ NOTE: Status can change from `PENDING_ACCEPTANCE` to `NOT_ACCEPTED` or `ACCEPTED
 
 If the bet was NOT_ACCEPTED, the response would be:
 
-     {
-        "straightBets": [
-           {
-            "uniqueRequestId": "86a90ab9-fca1-4703-a11c-ce329a85584e",
-            "betStatus": "NOT_ACCEPTED"
-           }
-       ]
-     }
+>      {
+>         "straightBets": [
+>            {
+>             "uniqueRequestId": "86a90ab9-fca1-4703-a11c-ce329a85584e",
+>             "betStatus": "NOT_ACCEPTED"
+>            }
+>        ]
+>      }
 
 
 If the bet was ACCEPTED, the response includes the full bet details:
 
-     {
-    "straightBets": [
-         {
-            "betId": 800110193,
-            "uniqueRequestId": "86a90ab9-fca1-4703-a11c-ce329a85584e",
-            "wagerNumber": 1,
-            "placedAt": "2017-12-20T21:57:22Z",
-            "betStatus": "ACCEPTED",
-            "betType": "MONEYLINE",
-            "win": 2519.25,
-            "risk": 11991.63,
-            "oddsFormat": "AMERICAN",
-            "updateSequence": 175277412,
-            "sportId": 29,
-            "leagueId": 5595,
-            "eventId": 799939900,
-            "price": -476,
-            "teamName": "Universitario",
-            "team1": "Universitario",
-            "team2": "Club Petrolero",
-            "periodNumber": 0,
-            "isLive": "TRUE"
-         }
-       ]
-     }
+>      {
+>     "straightBets": [
+>          {
+>             "betId": 800110193,
+>             "uniqueRequestId": "86a90ab9-fca1-4703-a11c-ce329a85584e",
+>             "wagerNumber": 1,
+>             "placedAt": "2017-12-20T21:57:22Z",
+>             "betStatus": "ACCEPTED",
+>             "betType": "MONEYLINE",
+>             "win": 2519.25,
+>             "risk": 11991.63,
+>             "oddsFormat": "AMERICAN",
+>             "updateSequence": 175277412,
+>             "sportId": 29,
+>             "leagueId": 5595,
+>             "eventId": 799939900,
+>             "price": -476,
+>             "teamName": "Universitario",
+>             "team1": "Universitario",
+>             "team2": "Club Petrolero",
+>             "periodNumber": 0,
+>             "isLive": "TRUE"
+>          }
+>        ]
+>      }
 
 We apply live delay of around 6 seconds, so the first call to `Get Bets V2` should be 6 seconds after placing a bet.
 
