@@ -77,7 +77,7 @@ For each event and bet type you want to bet on, construct a `Leg` object for `Ge
 Construct a list of legs using `lineId` values from `Get Parlay Lines` response and specify `roundRobbinOptions` out of those returned in the `Get Parlay Lines` response.
 ***
 ## How to Place a Teaser Bet
-***
+
 **Step 1 – Call Get Teaser Groups operation**
 
 This will return the list of teasers by group containing all the details for each teaser. For example; the minimum/maximum number of legs, payout combinations for the chosen teaser and leagues for each teaser.
@@ -95,7 +95,7 @@ Prior to submitting a teaser bet you can call this endpoint to validate your pro
 Using the information obtained from the previous steps, build and place your bet.
 ***
 ## How to Place a Special Bet
-***
+
 **Step 1 – Call Get Special Fixtures operation**
 
 This will return the list of specials that are currently offered. To get updates use delta requests (with `since `parameter)
