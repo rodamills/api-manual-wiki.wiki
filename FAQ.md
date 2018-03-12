@@ -35,13 +35,13 @@ How do I make sure my links to www.pinnacle.com are tracking correctly?
 
 **How to get odds changes?**
 
->    1) Call the snapshot /odds (without the since parameter) - this would return cached odds snapshot
->    2) Call the delta /odds (with the since parameter from the snapshot response) - to get all the changes since the snapshot.
+>   1) Call the snapshot /odds (without the since parameter) - this would return cached odds snapshot
+>   2) Call the delta /odds (with the since parameter from the snapshot response) - to get all the changes since the snapshot.
 
 >  Delta response has only changed periods, with all the markets that are currently offered. For example, if we offer period 0 and period 1 odds on an event and there was a change in one of the markets in period 1, the delta call will have only period 1 with all the markets that we currently offer, not just the changed markets, and the period 0 will not be in the delta response.
 
 > Example:
->    1) Snapshot has period 1 and period 0, and both of them have moneyline and spreads odds.
->    2) Delta call returns just period 1 with the same moneyline and totals
-> => This means that the period 0 did not have any changes, and on the period, 1 the spread is not offered anymore while the totals are offered now.
+>   1) Snapshot has period 1 and period 0, and both of them have moneyline and spreads odds.
+>   2) Delta call returns just period 1 with the same moneyline and totals
+>    => This means that the period 0 did not have any changes, and on the period, 1 the spread is not offered anymore while the totals are offered now.
 
