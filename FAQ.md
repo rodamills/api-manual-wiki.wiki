@@ -1,7 +1,7 @@
 
 **How often can I refresh your odds?**
 
-> Please check our fair use policy
+> Please check our fair use policy.
 
 How do I make sure my links to www.pinnacle.com are tracking correctly?
 
