@@ -55,9 +55,9 @@ PARAMETER - - - - - -GET ODDS RESPONSE PARAMETER
 4. PeriodNumber - - - - Period Type -> number
 
 5. team - - - - - - - - - - Depends on selected odds from:  
-                   - Spread Type  
-                   - Moneyline Type  
-                   - Team Total Points  
+                   * Spread Type  
+                   * Moneyline Type  
+                   * Team Total Points  
 
 >Check the value in the corresponding `Get Leagues Response -> League Type -> homeTeamType` and set the appropriate value.
 
@@ -83,7 +83,6 @@ Example 3:
 7. lineId - - - - - - - - - - - - Period Type -> lineId  
 
 8. altLineId - - - - - - - - - - -Spread Type ->altLineId  
-
            - - - - - - - - - - - - Total Points Type -> altLineId  
 ***
 
