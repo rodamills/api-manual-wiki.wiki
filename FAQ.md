@@ -21,7 +21,7 @@
 
 **How can I return only those sports and leagues which have data?**
 
-> `Get Sports` and `Get Leagues` operations have the `hasOfferings` property that indicates availability of the markets.
+>`Get Sports` and `Get Leagues` operations have the `hasOfferings` property that indicates availability of the markets.
 
 **How do you calculate maximum bet amounts for currencies other than USD?**
 
