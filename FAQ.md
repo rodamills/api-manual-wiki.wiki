@@ -1,4 +1,3 @@
-# FAQ
 
 **How often can I refresh your odds?**
 
