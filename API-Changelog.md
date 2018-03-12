@@ -4,9 +4,7 @@ Sr. No. 1: FIX: v1/odds/special - When contestant line is no longer offered, del
 
 Sr. No. 2: FIX: v1/line/special - API incorrectly returns successful response for offline events and when wager cutoff is in the past
 
-Sr. No. 3: Fix
-
-IX: /v1/line/special returns {"status": "OFFLINE"} when a contestant line is not offered (price = null)
+Sr. No. 3: FIX: /v1/line/special returns {"status": "OFFLINE"} when a contestant line is not offered (price = null)
 
 Sr. No. 4: FIX: v1/fixtures/settled for Tennis sometimes returns negative value for team1ScoreSets and team2ScoreSets fields
 
