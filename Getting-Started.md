@@ -21,7 +21,7 @@ To check the status of the placed bet, you need to call `Get Bets` operation and
 For bets on live events that are in `PENDING_ACCEPTANCE` state, you can call `Get Bets` every 5 sec to get the new status of the bet, if accepted or rejected.
 ***
 ## How to Place a Straight Bet
-***
+
 **Step 1 - Call Get Fixtures operation**
 
 This will return the list of events that are currently offered. To get updates, use delta requests (with `since` parameter)
