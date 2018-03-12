@@ -20,11 +20,10 @@ FIX: /v1/fixtures/special - eventId filtering not working
 ### October 11, 2017 - Bets API
 
 Sr. No. 1:  
-FEATURE: New operation /v2/bets/straight
-
-    New feature (fillType), give more flexibility to the client when specifying stake amount.
-    When betting on events with live delay, bet id is not in the response. Client has to use uniqueRequestId to check if the bet was accepted or not, by calling v2/bets?uniqueRequestIds={,}. For danger zone live betting, we still return betId in the response.
-    In case of successful place bet call, we return bet object now.
-    Status NOT_ACCEPTED is introduced as a replacement of REJECTED.
+FEATURE: New operation /v2/bets/straight  
+New feature (fillType), give more flexibility to the client when specifying stake amount.  
+When betting on events with live delay, bet id is not in the response. Client has to use uniqueRequestId to check if the bet was accepted or not, by calling v2/bets?uniqueRequestIds={,}. For danger zone live betting, we still return betId in the response.  
+In case of successful place bet call, we return bet object now.  
+Status NOT_ACCEPTED is introduced as a replacement of REJECTED.  
 
 For more details see https://pinnacleapi.github.io/betsapi#operation/Bets_StraightV2
