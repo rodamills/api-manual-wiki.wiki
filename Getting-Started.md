@@ -46,13 +46,13 @@ Table shows how to do mapping of Get Odds operation response to `Place Bet `and 
 
 > PARAMETER - - - - - - GET ODDS RESPONSE PARAMETER
 
-> sportId - - - - - - - sportId
+> sportId - - - - - - - - sportId
 
-> leagueId - - - - - - -League Type -> id
+> leagueId - - - - - - - League Type -> id
 
-> eventId - - - - - - - Event Type -> id
+> eventId - - - - - - - - Event Type -> id
 
-> PeriodNumber - - - - -Period Type -> number
+> PeriodNumber - - - - - - Period Type -> number
 ***
 
 If you call `Get Line` operation, use the `lineId` (`altLineId`) from the response.
