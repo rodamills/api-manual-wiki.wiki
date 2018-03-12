@@ -1,4 +1,4 @@
-**Table of Contents**    
+**Table of Contents**   
 20-Sep-2017 Version 7.12  
 27-Jul-2017 Version 7.11  
 19-Jul-2017 Version 7.10  
