@@ -83,3 +83,9 @@ FEATURE: 'cancellationReason' field added to response for 'v1/bets', 'v1/fixures
 ### Version 7.7
 
 Sr. No. 1:  
+FIX: Appropriate HTTP STATUS CODE on error.
+
+v2/leagues---Request Invalid  
+Previous Response: [Error Msg] (200)  
+New Response: BAD_REQUEST (400)
+
