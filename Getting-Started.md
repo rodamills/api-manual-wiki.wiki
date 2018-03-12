@@ -42,7 +42,7 @@ To place a bet, you need to call `Place Bet` operation.
 
 
 ***
-Table shows how to do mapping of Get Odds operation response to `Place Bet `and `Get Line` request.
+### How to do mapping of Get Odds operation response to `Place Bet `and `Get Line` request
 
 PARAMETER - - - - - -GET ODDS RESPONSE PARAMETER
 
