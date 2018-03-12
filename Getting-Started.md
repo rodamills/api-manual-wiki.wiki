@@ -79,12 +79,15 @@ PARAMETER - - - - - -GET ODDS RESPONSE PARAMETER
 >Then:  team=Team1
 
 6. handicap - - - - - - - - - - - Spread Type -> hdp
+
          - - - - - - - - - - - Total Points Type -> points
+
          - - - - - - - - - - - Team Total Points Type -> Total Points Type -> points
 
 7. lineId - - - - - - - - - - - - Period Type -> lineId
 
 8. altLineId - - - - - - - - - - -Spread Type ->altLineId
+
           - - - - - - - - - - -Total Points Type -> altLineId
 ***
 
