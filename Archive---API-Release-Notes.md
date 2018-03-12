@@ -176,11 +176,11 @@ API Version 7.5---Yes---Get Odds snapshot for an event with at least one period 
 API Version 7.5---Yes*--Get Odds Delta for an event with at least one period in the future
 
 *Note: GetOdds will return empty period if the cutoff time is in the past, similar to following:  
->  {"periods": [{  
->     "lineId": 314110088,  
->     "number": 0,  
->     "cutoff": "2016-06-22T21:00:00Z"  
->  }]}
+>            {"periods": [{  
+>                 "lineId": 314110088,  
+>                 "number": 0,  
+>                 "cutoff": "2016-06-22T21:00:00Z"  
+>            }]}
 
 Sr. No. 2:  
 IMPROVEMENT: HTTP status/Response codes adjusted
