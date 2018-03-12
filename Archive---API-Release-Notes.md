@@ -107,8 +107,8 @@ v1/odds/teaser or
 v1/periods or  
 v1/fixtures/special or  
 v1/fixtures/special/settled---Accept header set to application/xm  
-Previous HTTP_STATUS Response: INVALID_REQUEST_DATA (400) (200)  
-New HTTP_STATUS Response: ACCEPT_TYPE_NOT_SUPPORTED (406)
+Previous HTTP Status Response: INVALID_REQUEST_DATA (400) (200)  
+New HTTP Status Response: ACCEPT_TYPE_NOT_SUPPORTED (406)
 
 Sr. No. 2:  
 IMPROVEMENT: Invalid/missing base text for 'v1/translations' now return appropriate error message.
@@ -127,14 +127,14 @@ FIX: For '/v1/line' calls, handicap is now mandatory irrespective of the casing 
 
 FUTURE IMPROVEMENT (Planned for December 15th 2016): Output of betId for duplicate UniqueRequestId when placing all types of bets. BetId will be the Id for the previously Accepted bet. For straight and parlay bets, the response structure will change as follows:   
 
-Old Response: Http Status Code 400
+Previous Response: HTTP Status Code 400
 
 >            {
 >                 "code": "DUPLICATED_REQUEST",
 >                 "message": "Please use new uniqueRequestId."
 >            }
 
-New Response: Http Status Code 200 
+New Response: HTTP Status Code 200 
 
 >            {
 >                 "status": "PROCESSED_WITH_ERROR",
