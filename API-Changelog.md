@@ -1,4 +1,4 @@
-**January 4, 2018 - Lines API**
+### January 4, 2018 - Lines API
 
 Sr. No. 1:  
 FIX: v1/odds/special - When contestant line is no longer offered, delta calls on API should return contestant line with null price
@@ -12,7 +12,7 @@ FIX: /v1/line/special returns {"status": "OFFLINE"} when a contestant line is no
 Sr. No. 4:  
 FIX: v1/fixtures/settled for Tennis sometimes returns negative value for team1ScoreSets and team2ScoreSets fields
 
-**December 21, 2017 - Lines API**
+## December 21, 2017 - Lines API
 
 Sr. No. 1: FIX: /v1/fixtures/special - eventId filtering not working
 
