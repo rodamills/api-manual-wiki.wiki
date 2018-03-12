@@ -134,3 +134,13 @@ Old Response: Http Status Code 400
 >                 "message": "Please use new uniqueRequestId."
 >            }
 
+New Response: Http Status Code 200 
+
+>            {
+>                 "status": "PROCESSED_WITH_ERROR",
+>                 "errorCode": "DUPLICATED_REQUEST",
+>                 "betId": 481392270,
+>                 "uniqueRequestId": "dff9d834-87c4-46c7-8232-06a4dceff9dd"
+>            }
+
+For API client developers: Please implement handling for both old and new formats so your code will correctly handle the transition period.
