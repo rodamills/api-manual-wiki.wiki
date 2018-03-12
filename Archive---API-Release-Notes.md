@@ -30,3 +30,53 @@ FIX: Specials: Incorrect contestant prices in '/v1/odds/special'. '/v1/line/spec
 ***
 ### Version 7.11
 
+Sr. No. 1:  
+FEATURE: Support Live Delay for Live Soccer Games
+
+***
+### Version 7.10
+
+**LINES API**
+
+Sr. No. 1:  
+FIX: 500 Internal Error on Get Parlay Line
+
+Sr. No. 2:  
+FIX: Incorrect Limits for certain customers on Get Line
+
+Sr. No. 3:  
+FEATURE: Add league name to the Get Fixtures response
+
+**BETS API**
+
+Sr. No. 1:  
+FEATURE: New operation Get Betting Status
+
+Sr. No. 2:  
+FEATURE: isMaxStakeBet, new property in the Place Bet request 
+
+Sr. No. 3:  
+FEATURE: updateSequence, new property in the Get Bets response for all bet types.
+
+### Version 7.9
+
+Sr. No. 1:  
+IMPROVEMENT: Performance optimizations when querying lines
+
+Sr. No. 2:  
+FIX: Parlay odds returning incorrect values
+
+Sr. No. 3:  
+FEATURE: New Contest Limits calculation
+
+### Version 7.8
+
+Sr. No. 1:  
+FEATURE: NEW OPERATION ['/v1/cancellationReasons'] - Get cancellation reasons API call
+
+Sr. No. 2:  
+FEATURE: 'cancellationReason' field added to response for 'v1/bets', 'v1/fixures/settled' and 'v1/fixtures/special/settled' operations
+
+### Version 7.7
+
+Sr. No. 1:  
