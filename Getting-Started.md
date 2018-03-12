@@ -77,6 +77,15 @@ team - - - - - - - - - - Depends on selected odds from:
 >Given: homeTeamType="Team2"
 >When:  Selected odds is Team Total Points Type -> away
 >Then:  team=Team1
+
+handicap - - - - - - - - - - - Spread Type -> hdp
+         - - - - - - - - - - - Total Points Type -> points
+         - - - - - - - - - - - Team Total Points Type -> Total Points Type -> points
+
+lineId - - - - - - - - - - - - Period Type -> lineId
+
+altLineId - - - - - - - - - - -Spread Type ->altLineId
+          - - - - - - - - - - -Total Points Type -> altLineId
 ***
 
 If you call `Get Line` operation, use the `lineId` (`altLineId`) from the response.
