@@ -2,7 +2,7 @@ This API is protected by copyright laws and is provided free of charge only to o
 
 The use of this free resource is subject to our _Fair Use Policy_ which is set out below.
 
-Use of the API constitutes your agreement to this policy. You understand and agree that at our sole discretion, and without prior notice, we may block access to our site if we believe that your use of our site has violated or is inconsistent with this Fair Use Policy.
+Use of the API constitutes your agreement to this policy. You understand and agree that at our sole discretion, and without prior notice, we may block access to our site if we believe that your use of our site has violated or is inconsistent with this _Fair Use Policy_.
 
 We may at any time, and at our sole discretion, modify this _Fair Use Policy_, with or without prior notice. Any such modification will be effective immediately upon public posting. Your continued use of our APIs and this site following such modification constitutes your acceptance of the modified terms in this _Fair Use Policy_.
 
