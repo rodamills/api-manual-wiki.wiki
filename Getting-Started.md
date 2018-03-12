@@ -148,7 +148,8 @@ If the bet was NOT_ACCEPTED, the response would be:
 
 
 If the bet was ACCEPTED, the response includes the full bet details:
-{
+
+     {
     "straightBets": [
         {
             "betId": 800110193,
@@ -171,8 +172,8 @@ If the bet was ACCEPTED, the response includes the full bet details:
             "periodNumber": 0,
             "isLive": "TRUE"
         }
-    ]
-}
+      ]
+     }
 
 We apply live delay of around 6 seconds, so the first call to Get Bets V2 should be 6 seconds after placing a bet.
 
