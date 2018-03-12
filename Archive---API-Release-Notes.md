@@ -170,10 +170,10 @@ API Version 7.5---No----Get Odds snapshot for an event with all periods in the p
 API Version 7.5---Yes*--Get Odds Delta for an event with all periods in the past
 
 *Note: GetOdds will return empty period if the cutoff time is in the past, similar to following:  
-> {"periods": [{
->     "lineId": 314110088,
->     "number": 0,
->     "cutoff": "2016-06-22T21:00:00Z"
+> {"periods": [{  
+>     "lineId": 314110088,  
+>     "number": 0,  
+>     "cutoff": "2016-06-22T21:00:00Z"  
 > }]}
 
 
