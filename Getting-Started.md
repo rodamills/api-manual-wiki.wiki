@@ -84,7 +84,7 @@ Example 3:
 
 8. altLineId - - - - - - - - - - -Spread Type ->altLineId  
 
-          - - - - - - - - - - -Total Points Type -> altLineId  
+           - - - - - - - - - - - - Total Points Type -> altLineId  
 ***
 
 If you call `Get Line` operation, use the `lineId` (`altLineId`) from the response.
