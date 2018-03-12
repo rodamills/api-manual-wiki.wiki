@@ -46,18 +46,18 @@ Table shows how to do mapping of Get Odds operation response to `Place Bet `and 
 
 PARAMETER - - - - - -GET ODDS RESPONSE PARAMETER
 
-sportId - - - - - - - - - sportId
+1. sportId - - - - - - - - - sportId
 
-leagueId - - - - - - - - League Type -> id
+2. leagueId - - - - - - - - League Type -> id
 
-eventId - - - - - - - - - Event Type -> id
+3. eventId - - - - - - - - - Event Type -> id
 
-PeriodNumber - - - - Period Type -> number
+4. PeriodNumber - - - - Period Type -> number
 
-team - - - - - - - - - - Depends on selected odds from: 
- * Spread Type
- * Moneyline Type
- * Team Total Points
+5. team - - - - - - - - - - Depends on selected odds from: 
+                   - Spread Type
+                   - Moneyline Type
+                   - Team Total Points
 
 >Check the value in the corresponding `Get Leagues Response -> League Type -> homeTeamType` and set the appropriate value.
 
@@ -78,13 +78,13 @@ team - - - - - - - - - - Depends on selected odds from:
 >When:  Selected odds is Team Total Points Type -> away
 >Then:  team=Team1
 
-handicap - - - - - - - - - - - Spread Type -> hdp
+6. handicap - - - - - - - - - - - Spread Type -> hdp
          - - - - - - - - - - - Total Points Type -> points
          - - - - - - - - - - - Team Total Points Type -> Total Points Type -> points
 
-lineId - - - - - - - - - - - - Period Type -> lineId
+7. lineId - - - - - - - - - - - - Period Type -> lineId
 
-altLineId - - - - - - - - - - -Spread Type ->altLineId
+8. altLineId - - - - - - - - - - -Spread Type ->altLineId
           - - - - - - - - - - -Total Points Type -> altLineId
 ***
 
