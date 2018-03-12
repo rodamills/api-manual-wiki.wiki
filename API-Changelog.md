@@ -27,3 +27,16 @@ In case of successful place bet call, we return bet object now.
 Status NOT_ACCEPTED is introduced as a replacement of REJECTED.  
 _For more details_, see https://pinnacleapi.github.io/betsapi#operation/Bets_StraightV2  
 
+Sr. No. 2:  
+FEATURE: New operation /v2/bets/straight  
+Query bets by uniqueRequestId is now supported in /v2/bets only.  
+For more details see https://pinnacleapi.github.io/betsapi#tag/Get-Bets
+
+Sr. No. 3:  
+BUGFIX: Place bet operations return proper error in case of zero stake
+
+Sr. No. 4:  
+DECOMMISSION: /v1/bets/place will be decommissioned January 15th 2018, please migrate to /v2/bets/straight
+
+Sr. No. 5:  
+DECOMMISSION: /v1/bets will be decommissioned January 15th 2018, please migrate to /v2/bets  
