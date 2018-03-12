@@ -14,11 +14,13 @@ FIX: v1/fixtures/settled for Tennis sometimes returns negative value for team1Sc
 
 ### December 21, 2017 - Lines API
 
-Sr. No. 1: FIX: /v1/fixtures/special - eventId filtering not working
+Sr. No. 1:  
+FIX: /v1/fixtures/special - eventId filtering not working
 
 ### October 11, 2017 - Bets API
 
-Sr. No. 1: FEATURE: New operation /v2/bets/straight
+Sr. No. 1:  
+FEATURE: New operation /v2/bets/straight
 
     New feature (fillType), give more flexibility to the client when specifying stake amount.
     When betting on events with live delay, bet id is not in the response. Client has to use uniqueRequestId to check if the bet was accepted or not, by calling v2/bets?uniqueRequestIds={,}. For danger zone live betting, we still return betId in the response.
