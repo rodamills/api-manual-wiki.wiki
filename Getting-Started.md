@@ -44,7 +44,7 @@ To place a bet, you need to call `Place Bet` operation.
 ***
 Table shows how to do mapping of Get Odds operation response to `Place Bet `and `Get Line` request.
 
-> PARAMETER - - - - - - GET ODDS RESPONSE PARAMETER
+> PARAMETER - - - - - -GET ODDS RESPONSE PARAMETER
 
 > sportId - - - - - - - - - sportId
 
@@ -52,7 +52,7 @@ Table shows how to do mapping of Get Odds operation response to `Place Bet `and 
 
 > eventId - - - - - - - - - Event Type -> id
 
-> PeriodNumber - - - - - - - Period Type -> number
+> PeriodNumber - - - - -Period Type -> number
 ***
 
 If you call `Get Line` operation, use the `lineId` (`altLineId`) from the response.
