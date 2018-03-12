@@ -62,8 +62,11 @@ PARAMETER - - - - - -GET ODDS RESPONSE PARAMETER
 >Check the value in the corresponding `Get Leagues Response -> League Type -> homeTeamType` and set the appropriate value.
 
 > Example 1:
+
 >   Given: homeTeamType="Team1"
+
 >   When:  Selected odds is Spread Type -> away
+
 >   Then:  team=Team2
 
 
