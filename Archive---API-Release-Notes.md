@@ -124,4 +124,13 @@ IMPROVEMENT: For all 500 error responses, where format is json, 'ref' field is r
 
 Sr. No. 6:  
 FIX: For '/v1/line' calls, handicap is now mandatory irrespective of the casing of the betType parameter value. This doesn't apply for Moneyline.  
+
 FUTURE IMPROVEMENT (Planned for December 15th 2016): Output of betId for duplicate UniqueRequestId when placing all types of bets. BetId will be the Id for the previously Accepted bet. For straight and parlay bets, the response structure will change as follows:   
+
+Old Response: Http Status Code 400
+
+>            {
+>                 "code": "DUPLICATED_REQUEST",
+>                 "message": "Please use new uniqueRequestId."
+>            }
+
