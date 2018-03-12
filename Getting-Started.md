@@ -47,8 +47,11 @@ Table shows how to do mapping of Get Odds operation response to `Place Bet `and 
 PARAMETER - - - - - - GET ODDS RESPONSE PARAMETER
 
 sportId - - - - - - - sportId
+
 leagueId - - - - - - -League Type -> id
+
 eventId - - - - - - - Event Type -> id
+
 PeriodNumber - - - - -Period Type -> number
 ***
 
