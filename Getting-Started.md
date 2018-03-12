@@ -54,7 +54,7 @@ PARAMETER - - - - - -GET ODDS RESPONSE PARAMETER
 
 4. PeriodNumber - - - - Period Type -> number
 
-5. team - - - - - - - - - - Depends on selected odds from: 
+5. team - - - - - - - - - - Depends on selected odds from:  
                    - Spread Type  
                    - Moneyline Type  
                    - Team Total Points  
