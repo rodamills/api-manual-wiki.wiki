@@ -144,3 +144,22 @@ New Response: HTTP Status Code 200
 >            }
 
 For API client developers: Please implement handling for both old and new formats so your code will correctly handle the transition period.
+
+***
+### Version 7.6
+
+Sr. No. 1:  
+BUG: API returns XML on /odds and /fixtures when ContentType header value is XML and Accept header is not specified
+
+Sr. No. 2:  
+FEATURE: Add eventId filter to Get Odds and Get Fixtures call
+
+Sr. No. 3:  
+IMPROVEMENT: Get CANCELLED Bets performance improvement
+
+***
+### Version 7.5
+
+Sr. No. 1:  
+
+
