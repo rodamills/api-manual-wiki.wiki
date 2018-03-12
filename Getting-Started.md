@@ -77,8 +77,8 @@ Example 3:
 >Then:  team=Team1  
 
 6. handicap - - - - - - - - - - - Spread Type -> hdp  
- - - - - - - - - - - - - - - - - - Total Points Type -> points  
- - - - - - - - - - - - - - - - - - - - Team Total Points Type -> Total Points Type -> points  
+           - - - - - - - - - - - - Total Points Type -> points  
+           - - - - - - - - - - - - - Team Total Points Type -> Total Points Type -> points  
 
 7. lineId - - - - - - - - - - - - Period Type -> lineId  
 
