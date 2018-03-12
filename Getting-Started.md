@@ -125,12 +125,12 @@ As long as the bet is in `PENDING_ACCEPTANCE`, the response would be:
 
 >      {
 >       "straightBets": [
-         {
-            "uniqueRequestId": "86a90ab9-fca1-4703-a11c-ce329a85584e",
-            "betStatus": " PENDING_ACCEPTANCE"
-         }
-       ]
-     } 
+>          {
+>             "uniqueRequestId": "86a90ab9-fca1-4703-a11c-ce329a85584e",
+>             "betStatus": " PENDING_ACCEPTANCE"
+>          }
+>        ]
+>      } 
 
 NOTE: Status can change from `PENDING_ACCEPTANCE` to `NOT_ACCEPTED` or `ACCEPTED`
 
