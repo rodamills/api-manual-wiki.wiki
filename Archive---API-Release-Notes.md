@@ -8,6 +8,7 @@
 30-Aug-2016 Version 7.6  
 21-Jul-2016 Version 7.5
 
+***
 ### Version 7.12
 
 Sr. No. 1:  
@@ -25,5 +26,6 @@ FIX: v2/leagues now returns "400 - Bad Request" when provided with invalid sport
 Sr. No. 5:  
 FIX: Specials: Incorrect contestant prices in '/v1/odds/special'. '/v1/line/special' returns correct price.
 
+***
 ### Version 7.11
 
