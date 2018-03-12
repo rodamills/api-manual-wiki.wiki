@@ -6,9 +6,7 @@
 **How do I make sure my links to www.pinnacle.com are tracking correctly?**
 
 > Please ensure that any links back to www.pinnacle.com are tagged with your tracking link.
-
 > Your tracking links are available from your affiliate account accessed at [http://affiliates.pinnacle.com](http://affiliates.pinnacle.com)
-
 > A correct tracking link will have the format:   http://affiliates.pinnacle.com/processing/clickthrgh.asp?btag=a_numbersb_numbers
 
 **Do you cache responses? For how long?**
