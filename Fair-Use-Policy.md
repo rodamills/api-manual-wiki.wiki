@@ -22,8 +22,8 @@ You will not attempt, nor encourage others to:
 
 The following limitations must be observed per sport:
 
-- Requests made for the `/fixtures` and `/odds` operation "without" the `since` parameter must be restricted to once every 60 seconds;
-- Requests made for the `/fixtures` and `/odds` operation "with" the `since` parameter must be restricted to once every 5 seconds.
+- Requests made for the `/fixtures` and `/odds` operation "without the `since` parameter" must be restricted to once every 60 seconds;
+- Requests made for the `/fixtures` and `/odds` operation "with the `since` parameter" must be restricted to once every 5 seconds.
 
  
 
