@@ -3,7 +3,7 @@
 
 > Please check our [fair use policy](https://github.com/rodamills/api-manual-wiki/wiki/Fair-Use-Policy).
 
-How do I make sure my links to www.pinnacle.com are tracking correctly?
+**How do I make sure my links to www.pinnacle.com are tracking correctly?**
 
 > Please ensure that any links back to www.pinnacle.com are tagged with your tracking link.
 
