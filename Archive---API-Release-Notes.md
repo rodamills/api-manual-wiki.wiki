@@ -161,5 +161,20 @@ IMPROVEMENT: Get CANCELLED Bets performance improvement
 ### Version 7.5
 
 Sr. No. 1:  
+IMPROVEMENT: Change on the Get Odds behavior. Events and periods will appear in the response as per the matrix.
+
+API Version 7.4---Yes---Get Odds snapshot for an event with all periods in the past  
+API Version 7.4---Yes---Get Odds Delta for an event with all periods in the past
+
+API Version 7.5---No----Get Odds snapshot for an event with all periods in the past  
+API Version 7.5---Yes*--Get Odds Delta for an event with all periods in the past
+
+*Note: GetOdds will return empty period if the cutoff time is in the past, similar to following:  
+> {"periods": [{
+>     "lineId": 314110088,
+>     "number": 0,
+>     "cutoff": "2016-06-22T21:00:00Z"
+> }]}
+
 
 
