@@ -76,7 +76,7 @@ Example 3:
 >When:  Selected odds is Team Total Points Type -> away  
 >Then:  team=Team1  
 
-6. handicap - - - - - - - Spread Type -> hdp  
+6. handicap - - - - - - -Spread Type -> hdp  
            - - - - - - - - - - - - - Total Points Type -> points  
            - - - - - - - - - - - - - Team Total Points Type -> Total Points Type -> points  
 
