@@ -166,8 +166,14 @@ IMPROVEMENT: Change on the Get Odds behavior. Events and periods will appear in 
 API Version 7.4---Yes---Get Odds snapshot for an event with all periods in the past  
 API Version 7.4---Yes---Get Odds Delta for an event with all periods in the past
 
+API Version 7.4---Yes---Get Odds snapshot for an event with at least one period in the future
+API Version 7.4---Yes---Get Odds Delta for an event with at least one period in the future
+
 API Version 7.5---No----Get Odds snapshot for an event with all periods in the past  
 API Version 7.5---Yes*--Get Odds Delta for an event with all periods in the past
+
+API Version 7.5---Yes---Get Odds snapshot for an event with at least one period in the future
+API Version 7.5---Yes*--Get Odds Delta for an event with at least one period in the future
 
 *Note: GetOdds will return empty period if the cutoff time is in the past, similar to following:  
 > {"periods": [{  
@@ -176,5 +182,7 @@ API Version 7.5---Yes*--Get Odds Delta for an event with all periods in the past
 >     "cutoff": "2016-06-22T21:00:00Z"  
 > }]}
 
+Sr. No. 2:  
+IMPROVEMENT: HTTP status/Response codes adjusted
 
 
