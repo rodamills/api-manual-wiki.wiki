@@ -55,9 +55,9 @@ PARAMETER - - - - - -GET ODDS RESPONSE PARAMETER
 4. PeriodNumber - - - - Period Type -> number
 
 5. team - - - - - - - - - - Depends on selected odds from: 
-                   - Spread Type
-                   - Moneyline Type
-                   - Team Total Points
+                   - Spread Type  
+                   - Moneyline Type  
+                   - Team Total Points  
 
 >Check the value in the corresponding `Get Leagues Response -> League Type -> homeTeamType` and set the appropriate value.
 
@@ -68,25 +68,25 @@ Example 1:
 >   Then:  team=Team2  
 
 Example 2:
->When:  Selected odds is Moneyline Type -> draw
->Then:  team=Draw
+>When:  Selected odds is Moneyline Type -> draw  
+>Then:  team=Draw  
 
 Example 3:
->Given: homeTeamType="Team2"
->When:  Selected odds is Team Total Points Type -> away
->Then:  team=Team1
+>Given: homeTeamType="Team2"  
+>When:  Selected odds is Team Total Points Type -> away  
+>Then:  team=Team1  
 
-6. handicap - - - - - - - - - - - Spread Type -> hdp
+6. handicap - - - - - - - - - - - Spread Type -> hdp  
 
-         - - - - - - - - - - - Total Points Type -> points
+         - - - - - - - - - - - Total Points Type -> points  
 
-         - - - - - - - - - - - Team Total Points Type -> Total Points Type -> points
+         - - - - - - - - - - - Team Total Points Type -> Total Points Type -> points  
 
-7. lineId - - - - - - - - - - - - Period Type -> lineId
+7. lineId - - - - - - - - - - - - Period Type -> lineId  
 
-8. altLineId - - - - - - - - - - -Spread Type ->altLineId
+8. altLineId - - - - - - - - - - -Spread Type ->altLineId  
 
-          - - - - - - - - - - -Total Points Type -> altLineId
+          - - - - - - - - - - -Total Points Type -> altLineId  
 ***
 
 If you call `Get Line` operation, use the `lineId` (`altLineId`) from the response.
