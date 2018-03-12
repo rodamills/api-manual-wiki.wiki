@@ -80,9 +80,9 @@ Example 3:
            - - - - - - - - - - - - - Total Points Type -> points  
            - - - - - - - - - - - - - Team Total Points Type -> Total Points Type -> points  
 
-7. lineId - - - - - - - - - - - - Period Type -> lineId  
+7. lineId - - - - - - - - - Period Type -> lineId  
 
-8. altLineId - - - - - - - - - - -Spread Type ->altLineId  
+8. altLineId - - - - - - - -Spread Type ->altLineId  
            - - - - - - - - - - - - Total Points Type -> altLineId  
 ***
 
